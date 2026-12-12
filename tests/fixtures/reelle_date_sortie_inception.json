@@ -1,0 +1,14 @@
+{
+  "head" : {
+    "vars" : [ "releaseDate" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2010-07-08T00:00:00Z"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,23 @@
+# Récupère les propriétés DBpedia confirmées et les descriptions fr/en.
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?property ?value ?language WHERE {
+  VALUES ?resource { __DBPEDIA_RESOURCE__ }
+  VALUES ?property {
+    dbo:description
+    <http://dbpedia.org/ontology/Work/runtime>
+    dbo:runtime
+    dbo:director
+    dbo:producer
+    dbo:starring
+  }
+  ?resource ?property ?value.
+  FILTER(
+    (?property = dbo:description && ISLITERAL(?value) &&
+      LANG(?value) IN ("fr", "en")) ||
+    (?property != dbo:description &&
+      (!ISLITERAL(?value) || LANG(?value) = ""))
+  )
+  BIND(IF(ISLITERAL(?value), LANG(?value), "") AS ?language)
+}
+ORDER BY ?property ?language STR(?value)
+LIMIT 100

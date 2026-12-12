@@ -1,0 +1,18 @@
+# Compte jusqu'à 21 films distincts : 21 signifie « 20+ », pas un total exact.
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT (COUNT(?film) AS ?total)
+WHERE {
+  {
+    SELECT DISTINCT ?film
+    WHERE {
+      VALUES ?person { __PERSON_QID__ }
+      VALUES ?roleProperty { __ROLE_PROPERTY__ }
+
+      ?film ?roleProperty ?person.
+      ?film wdt:P31/wdt:P279* wd:Q11424.
+    }
+    LIMIT 21
+  }
+}
+LIMIT 1

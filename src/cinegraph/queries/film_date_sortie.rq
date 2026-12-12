@@ -1,0 +1,6 @@
+# Renvoie une seule date de sortie, la plus ancienne valeur P577.
+SELECT (MIN(?date) AS ?releaseDate) WHERE {
+  VALUES ?film { __FILM_QID__ }
+  ?film wdt:P577 ?date.
+}
+LIMIT 1

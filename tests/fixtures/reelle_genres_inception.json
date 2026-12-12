@@ -1,0 +1,168 @@
+{
+  "head" : {
+    "vars" : [ "entity", "entityLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1200678"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mystery film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1200678"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "film ou téléfilm à énigme"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130232"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "drama film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130232"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "drame"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188473"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "action film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188473"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "film et téléfilm d'action"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20656232"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "science fiction action film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20656232"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "film d'action de science-fiction"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2484376"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "thriller film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2484376"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "thriller"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319221"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "adventure film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319221"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "film ou téléfilm d'aventure"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q471839"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "science fiction film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q471839"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "cinéma de science-fiction"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q496523"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "heist film"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q496523"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "film ou téléfilm de casse"
+      }
+    } ]
+  }
+}

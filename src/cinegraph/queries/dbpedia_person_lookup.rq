@@ -1,0 +1,9 @@
+# Trouve une ressource DBpedia uniquement par owl:sameAs exact vers le QID.
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT DISTINCT ?resource ?wikidataUri WHERE {
+  ?resource owl:sameAs __WIKIDATA_ENTITY_URI__.
+  BIND(__WIKIDATA_ENTITY_URI__ AS ?wikidataUri)
+  FILTER(STRSTARTS(STR(?resource), "http://dbpedia.org/resource/"))
+}
+ORDER BY ?resource
+LIMIT 2

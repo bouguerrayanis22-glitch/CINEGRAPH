@@ -1,0 +1,38 @@
+{
+  "head" : {
+    "vars" : [ "person", "personLabelFr", "personLabelEn", "personLabelMul", "birthYear", "descriptionFr", "descriptionEn", "descriptionMul" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "birthYear" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1974"
+      },
+      "descriptionFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "acteur, producteur et scénariste américain"
+      },
+      "descriptionEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "American actor and producer (born 1974)"
+      }
+    } ]
+  }
+}

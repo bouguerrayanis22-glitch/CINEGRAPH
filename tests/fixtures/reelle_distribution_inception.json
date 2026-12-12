@@ -1,0 +1,463 @@
+{
+  "head" : {
+    "vars" : [ "actor", "actorLabelFr", "actorLabelEn", "actorLabelMul", "order", "totalActors" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1225469"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Dileep Rao"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dileep Rao"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123351"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Michael Caine"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Michael Caine"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Michael Caine"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q173399"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Elliot Page"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Elliot Page"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Elliot Page"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q177311"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Joseph Gordon-Levitt"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Joseph Gordon-Levitt"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Joseph Gordon-Levitt"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18415482"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Tohoru Masamune"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tohoru Masamune"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18720063"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Claire Geare"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Claire Geare"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Claire Geare"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202589"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Cillian Murphy"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cillian Murphy"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Cillian Murphy"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208026"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Tom Hardy"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tom Hardy"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Tom Hardy"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211553"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Ken Watanabe"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ken Watanabe"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Ken Watanabe"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q217137"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Pete Postlethwaite"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pete Postlethwaite"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Pete Postlethwaite"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2397879"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Taylor Geare"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Taylor Geare"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q269309"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Talulah Riley"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Talulah Riley"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Talulah Riley"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q299317"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Tom Berenger"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tom Berenger"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Tom Berenger"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3046377"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Earl Cameron"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Earl Cameron"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3507348"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Silvie Laguna"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Silvie Laguna"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3560613"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Virgile Bramly"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Virgile Bramly"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3573137"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Yuji Okumoto"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Yuji Okumoto"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q386249"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Michael Gaston"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Michael Gaston"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "actorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Michael Gaston"
+      }
+    }, {
+      "actor" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q532169"
+      },
+      "actorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Lukas Haas"
+      },
+      "actorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lukas Haas"
+      },
+      "totalActors" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      }
+    } ]
+  }
+}

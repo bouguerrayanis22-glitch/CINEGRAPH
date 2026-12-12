@@ -1,0 +1,61 @@
+{
+  "head" : {
+    "vars" : [ "film", "filmLabelFr", "filmLabelEn", "filmLabelMul", "releaseDate", "director", "directorLabelFr", "directorLabelEn", "directorLabelMul" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25188"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Inception"
+      },
+      "director" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Inception"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2010-07-08T00:00:00Z"
+      },
+      "directorLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q85520081"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Inception"
+      },
+      "director" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q84701006"
+      },
+      "directorLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Danial Hajibarat"
+      },
+      "directorLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Danial Hajibarat"
+      }
+    } ]
+  }
+}

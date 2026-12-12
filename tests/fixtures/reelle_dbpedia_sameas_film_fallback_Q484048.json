@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["resource", "wikidataUri"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "resource": { "type": "uri", "value": "http://dbpedia.org/resource/Am\u00E9lie" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q484048" }} ] } }

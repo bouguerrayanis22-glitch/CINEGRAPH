@@ -1,0 +1,48 @@
+{
+  "head" : {
+    "vars" : [ "person", "personLabelFr", "personLabelEn", "personLabelMul", "birthYear", "descriptionFr", "descriptionEn", "descriptionMul" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141597709"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Christopher Noland"
+      },
+      "descriptionEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "American Tech Entrepreneur and Filmmaker"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "descriptionEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "English-American filmmaker (born 1970)"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "birthYear" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1970"
+      },
+      "descriptionFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "cinéaste anglais et américain (né en 1970)"
+      }
+    } ]
+  }
+}

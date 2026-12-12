@@ -1,0 +1,11 @@
+# Renvoie les QID et libellés fr/en/mul des genres, sans jointure de langues.
+SELECT DISTINCT ?entity ?entityLabel WHERE {
+  VALUES ?film { __FILM_QID__ }
+  ?film wdt:P136 ?entity.
+  OPTIONAL {
+    ?entity rdfs:label ?entityLabel.
+    FILTER(LANG(?entityLabel) IN ("fr", "en", "mul"))
+  }
+}
+ORDER BY ?entity LANG(?entityLabel)
+LIMIT 100

@@ -1,0 +1,222 @@
+// Fixture synthétique de tests : simule des formes de réponses déjà observées; ce n'est pas une donnée Wikidata brute.
+{
+  "search_inception": {
+    "search": [
+      {
+        "id": "Q25188",
+        "label": "Inception",
+        "description": "film de science-fiction"
+      }
+    ]
+  },
+  "search_amelie": {
+    "search": [
+      {
+        "id": "Q484048",
+        "label": "Le Fabuleux Destin d'Amélie Poulain",
+        "description": "film français"
+      },
+      {
+        "id": "Q2538479",
+        "label": "Amélie",
+        "description": "titre associé"
+      }
+    ]
+  },
+  "search_dune": {
+    "search": [
+      {"id": "Q114819", "label": "Dune", "description": "film"},
+      {"id": "Q60834962", "label": "Dune", "description": "film"},
+      {"id": "Q987305", "label": "Dune", "description": "mini-série"},
+      {"id": "Q20972530", "label": "La Dune", "description": "film"}
+    ]
+  },
+  "search_no_date": {
+    "search": [
+      {"id": "Q800001", "label": "Film sans date", "description": "titre de test"}
+    ]
+  },
+  "search_empty": {
+    "searchinfo": {"search": "zzzxqqq"},
+    "search": []
+  },
+  "candidates": {
+    "head": {
+      "vars": [
+        "film", "filmLabelFr", "filmLabelEn", "filmLabelMul", "releaseDate",
+        "director", "directorLabelFr", "directorLabelEn", "directorLabelMul"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25188"},
+          "filmLabelEn": {"type": "literal", "xml:lang": "en", "value": "Inception"},
+          "releaseDate": {"type": "literal", "value": "2010-07-08T00:00:00Z"},
+          "director": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25191"},
+          "directorLabelMul": {"type": "literal", "xml:lang": "mul", "value": "Christopher Nolan"}
+        },
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25188"},
+          "filmLabelEn": {"type": "literal", "xml:lang": "en", "value": "Inception"},
+          "releaseDate": {"type": "literal", "value": "2011-01-01T00:00:00Z"},
+          "director": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25191"},
+          "directorLabelMul": {"type": "literal", "xml:lang": "mul", "value": "Christopher Nolan"}
+        },
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q484048"},
+          "filmLabelFr": {"type": "literal", "xml:lang": "fr", "value": "Le Fabuleux Destin d'Amélie Poulain"},
+          "releaseDate": {"type": "literal", "value": "2002-01-01T00:00:00Z"}
+        },
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q484048"},
+          "filmLabelFr": {"type": "literal", "xml:lang": "fr", "value": "Le Fabuleux Destin d'Amélie Poulain"},
+          "releaseDate": {"type": "literal", "value": "2001-02-28T00:00:00Z"}
+        },
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q114819"},
+          "filmLabelFr": {"type": "literal", "xml:lang": "fr", "value": "Dune"},
+          "releaseDate": {"type": "literal", "value": "1984-12-14T00:00:00Z"}
+        },
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q60834962"},
+          "filmLabelMul": {"type": "literal", "xml:lang": "mul", "value": "Dune"},
+          "releaseDate": {"type": "literal", "value": "2021-09-03T00:00:00Z"}
+        },
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q20972530"},
+          "filmLabelFr": {"type": "literal", "xml:lang": "fr", "value": "La Dune"},
+          "releaseDate": {"type": "literal", "value": "2014-01-01T00:00:00Z"}
+        },
+        {
+          "film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800001"}
+        }
+      ]
+    }
+  },
+  "people": {
+    "head": {"vars": ["relation", "person", "personLabelFr", "personLabelEn", "personLabelMul"]},
+    "results": {
+      "bindings": [
+        {
+          "relation": {"type": "literal", "value": "réalisateur"},
+          "person": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25191"},
+          "personLabelMul": {"type": "literal", "xml:lang": "mul", "value": "Christopher Nolan"}
+        },
+        {
+          "relation": {"type": "literal", "value": "producteur"},
+          "person": {"type": "uri", "value": "http://www.wikidata.org/entity/Q242951"},
+          "personLabelFr": {"type": "literal", "xml:lang": "fr", "value": "Emma Thomas"}
+        },
+        {
+          "relation": {"type": "literal", "value": "producteur"},
+          "person": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25191"},
+          "personLabelMul": {"type": "literal", "xml:lang": "mul", "value": "Christopher Nolan"}
+        }
+      ]
+    }
+  },
+  "actors_21": {
+    "head": {"vars": ["actor", "actorLabelEn", "order", "totalActors"]},
+    "results": {
+      "bindings": [
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800100"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 01"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800101"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 02"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800102"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 03"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800103"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 04"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800104"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 05"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800105"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 06"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800106"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 07"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800107"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 08"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800108"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 09"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800109"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 10"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800110"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 11"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800111"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 12"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800112"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 13"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800113"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 14"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800114"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 15"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800115"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 16"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800116"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 17"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800117"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 18"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800118"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 19"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800119"}, "actorLabelEn": {"type": "literal", "xml:lang": "en", "value": "Actor 20"}, "totalActors": {"type": "literal", "value": "21"}},
+        {"actor": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800120"}, "totalActors": {"type": "literal", "value": "21"}}
+      ]
+    }
+  },
+  "genres_pays_date": {
+    "head": {"vars": ["film", "filmLabelEn", "kind", "entity", "entityLabelFr", "entityLabelEn", "entityLabelMul", "releaseDate"]},
+    "results": {
+      "bindings": [
+        {"film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25188"}, "filmLabelEn": {"type": "literal", "xml:lang": "en", "value": "Inception"}, "kind": {"type": "literal", "value": "genre"}, "entity": {"type": "uri", "value": "http://www.wikidata.org/entity/Q130232"}, "entityLabelFr": {"type": "literal", "xml:lang": "fr", "value": "drame"}},
+        {"film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25188"}, "filmLabelEn": {"type": "literal", "xml:lang": "en", "value": "Inception"}, "kind": {"type": "literal", "value": "pays d'origine"}, "entity": {"type": "uri", "value": "http://www.wikidata.org/entity/Q30"}, "entityLabelFr": {"type": "literal", "xml:lang": "fr", "value": "États-Unis"}},
+        {"film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q25188"}, "filmLabelEn": {"type": "literal", "xml:lang": "en", "value": "Inception"}, "kind": {"type": "literal", "value": "date de sortie"}, "releaseDate": {"type": "literal", "value": "2010-07-08T00:00:00Z"}}
+      ]
+    }
+  },
+  "genres_only": {
+    "head": {"vars": ["entity", "entityLabel"]},
+    "results": {
+      "bindings": [
+        {
+          "entity": {"type": "uri", "value": "http://www.wikidata.org/entity/Q130232"},
+          "entityLabel": {"type": "literal", "xml:lang": "fr", "value": "drame"}
+        }
+      ]
+    }
+  },
+  "countries_only": {
+    "head": {"vars": ["entity", "entityLabel"]},
+    "results": {
+      "bindings": [
+        {
+          "entity": {"type": "uri", "value": "http://www.wikidata.org/entity/Q30"},
+          "entityLabel": {"type": "literal", "xml:lang": "fr", "value": "États-Unis"}
+        }
+      ]
+    }
+  },
+  "release_date_only": {
+    "head": {"vars": ["releaseDate"]},
+    "results": {
+      "bindings": [
+        {"releaseDate": {"type": "literal", "value": "2010-07-08T00:00:00Z"}}
+      ]
+    }
+  },
+  "entity_labels_multiple_languages": {
+    "head": {"vars": ["entity", "entityLabel"]},
+    "results": {
+      "bindings": [
+        {
+          "entity": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800010"},
+          "entityLabel": {"type": "literal", "xml:lang": "mul", "value": "Label multilingue"}
+        },
+        {
+          "entity": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800010"},
+          "entityLabel": {"type": "literal", "xml:lang": "en", "value": "English label"}
+        },
+        {
+          "entity": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800010"},
+          "entityLabel": {"type": "literal", "xml:lang": "fr", "value": "Libellé français"}
+        }
+      ]
+    }
+  },
+  "empty_results": {
+    "head": {"vars": []},
+    "results": {"bindings": []}
+  },
+  "missing_director": {
+    "head": {"vars": ["relation", "person"]},
+    "results": {"bindings": []}
+  },
+  "missing_date": {
+    "head": {"vars": ["film", "filmLabelFr", "filmLabelEn", "filmLabelMul", "releaseDate"]},
+    "results": {
+      "bindings": [
+        {"film": {"type": "uri", "value": "http://www.wikidata.org/entity/Q800001"}}
+      ]
+    }
+  }
+}

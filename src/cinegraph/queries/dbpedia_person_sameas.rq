@@ -1,0 +1,12 @@
+# Vérifie les liens Wikidata explicites des personnes liées au film.
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT DISTINCT ?person ?wikidataUri WHERE {
+  VALUES ?person { __DBPEDIA_PERSON_URI_VALUES__ }
+  ?person owl:sameAs ?wikidataUri.
+  FILTER(
+    STRSTARTS(STR(?person), "http://dbpedia.org/resource/") &&
+    STRSTARTS(STR(?wikidataUri), "http://www.wikidata.org/entity/Q")
+  )
+}
+ORDER BY ?person ?wikidataUri
+LIMIT 100

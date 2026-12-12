@@ -1,0 +1,29 @@
+# Sélectionne 20 films avant les libellés/dates, puis trie cet échantillon par date.
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT
+  ?film ?filmLabelFr ?filmLabelEn ?filmLabelMul
+  (MIN(?date) AS ?releaseDate)
+WHERE {
+  {
+    SELECT DISTINCT ?film
+    WHERE {
+      VALUES ?person { __PERSON_QID__ }
+      VALUES ?roleProperty { __ROLE_PROPERTY__ }
+
+      ?film ?roleProperty ?person.
+      ?film wdt:P31/wdt:P279* wd:Q11424.
+    }
+    LIMIT 20
+  }
+
+  OPTIONAL { ?film wdt:P577 ?date. }
+
+  OPTIONAL { ?film rdfs:label ?filmLabelFr. FILTER(LANG(?filmLabelFr) = "fr") }
+  OPTIONAL { ?film rdfs:label ?filmLabelEn. FILTER(LANG(?filmLabelEn) = "en") }
+  OPTIONAL { ?film rdfs:label ?filmLabelMul. FILTER(LANG(?filmLabelMul) = "mul") }
+}
+GROUP BY ?film ?filmLabelFr ?filmLabelEn ?filmLabelMul
+ORDER BY DESC(BOUND(?releaseDate)) DESC(?releaseDate) ?film
+LIMIT 20

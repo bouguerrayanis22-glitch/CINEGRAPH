@@ -1,0 +1,765 @@
+{
+  "head" : {
+    "vars" : [ "person", "personLabelFr", "personLabelEn", "personLabelMul", "instanceOf", "instanceOfLabelFr", "instanceOfLabelEn", "instanceOfLabelMul", "occupation", "occupationLabelFr", "occupationLabelEn", "occupationLabelMul" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1053574"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "producteur délégué ou productrice déléguée"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "executive producer"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10800557"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "acteur ou actrice de cinéma"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "film actor"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1208175"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "cadreur ou cadreuse"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "camera operator"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q222344"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "directeur ou directrice de la photographie"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cinematographer"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2526255"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "réalisateur ou réalisatrice de cinéma"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "film director"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282637"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "producteur ou productrice de cinéma"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "film producer"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3455803"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "réalisateur ou réalisatrice"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "director"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47541952"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "producteur ou productrice artistique"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "producer"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q69423232"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "scénariste de cinéma"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "film screenwriter"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7042855"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "monteur ou monteuse"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "film editor"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28389"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "scénariste"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "screenwriter"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36180"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "écrivain ou écrivaine"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "writer"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10798782"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "acteur ou actrice de télévision"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "television actor"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10800557"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "acteur ou actrice de cinéma"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "film actor"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2259451"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "acteur ou actrice de théâtre"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "stage actor"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282637"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "producteur ou productrice de cinéma"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "film producer"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3578589"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "écologiste"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "environmentalist"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28389"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "scénariste"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "screenwriter"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38111"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      },
+      "instanceOf" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5"
+      },
+      "instanceOfLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "être humain"
+      },
+      "instanceOfLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "human"
+      },
+      "occupation" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33999"
+      },
+      "occupationLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "acteur ou actrice"
+      },
+      "occupationLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "actor"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Leonardo DiCaprio"
+      }
+    } ]
+  }
+}

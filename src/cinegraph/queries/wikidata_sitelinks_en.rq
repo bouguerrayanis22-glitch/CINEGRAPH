@@ -1,0 +1,10 @@
+# Récupère les articles Wikipédia anglais associés aux films Wikidata fournis.
+PREFIX schema: <http://schema.org/>
+PREFIX wd: <http://www.wikidata.org/entity/>
+SELECT DISTINCT ?item ?article WHERE {
+  VALUES ?item { __WIKIDATA_QID_VALUES__ }
+  ?article schema:about ?item ;
+    schema:isPartOf <https://en.wikipedia.org/>.
+}
+ORDER BY ?item
+LIMIT 10

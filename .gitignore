@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary files and directories
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Notes and exploratory material not needed to run the project
+PLAN.md
+docs/archives-de-travail/
+docs/archives-exploration/
+docs/requetes-exploration/

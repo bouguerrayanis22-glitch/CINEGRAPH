@@ -1,0 +1,8 @@
+# Vérifie uniquement le triplet exact entre la ressource candidate et le QID.
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT DISTINCT ?resource ?wikidataUri WHERE {
+  VALUES ?resource { __DBPEDIA_RESOURCE__ }
+  VALUES ?wikidataUri { __WIKIDATA_ENTITY_URI__ }
+  ?resource owl:sameAs ?wikidataUri.
+}
+LIMIT 1

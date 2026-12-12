@@ -1,0 +1,5 @@
+# Vérifie que le endpoint DBpedia répond à une requête SPARQL triviale.
+SELECT ?s WHERE {
+  ?s ?p ?o.
+}
+LIMIT 1

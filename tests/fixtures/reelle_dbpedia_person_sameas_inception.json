@@ -1,0 +1,13 @@
+
+{ "head": { "link": [], "vars": ["person", "wikidataUri"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Christopher_Nolan" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q25191" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Cillian_Murphy" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q202589" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Elliot_Page" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q173399" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Joseph_Gordon-Levitt" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q177311" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Ken_Watanabe" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q211553" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Leonardo_DiCaprio" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q38111" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Marion_Cotillard" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q8927" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Michael_Caine" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q123351" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Tom_Berenger" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q299317" }},
+    { "person": { "type": "uri", "value": "http://dbpedia.org/resource/Tom_Hardy" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q208026" }} ] } }

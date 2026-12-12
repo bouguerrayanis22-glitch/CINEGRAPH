@@ -1,0 +1,17 @@
+
+{ "head": { "link": [], "vars": ["property", "value", "language"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/Work/runtime" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/description" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "en" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/description" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "fr" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/director" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/producer" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/producer" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/producer" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/runtime" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/starring" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/starring" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/starring" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/starring" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/starring" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }},
+    { "property": { "type": "uri", "value": "http://dbpedia.org/ontology/starring" }	, "value": { "type": "literal", "xml:lang": "arz", "value": "\u0641\u064A\u0644\u0645 2014" }	, "language": { "type": "literal", "value": "" }} ] } }

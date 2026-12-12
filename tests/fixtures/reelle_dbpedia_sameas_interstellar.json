@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["resource", "wikidataUri"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "resource": { "type": "uri", "value": "http://dbpedia.org/resource/Interstellar_(film)" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q13417189" }} ] } }

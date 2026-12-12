@@ -1,0 +1,48 @@
+{
+  "head" : {
+    "vars" : [ "entity", "entityLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q145"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United Kingdom"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q145"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Royaume-Uni"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "entityLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United States"
+      }
+    }, {
+      "entity" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "entityLabel" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "États-Unis"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,11 @@
+# Renvoie les QID et libellés fr/en/mul des pays d'origine.
+SELECT DISTINCT ?entity ?entityLabel WHERE {
+  VALUES ?film { __FILM_QID__ }
+  ?film wdt:P495 ?entity.
+  OPTIONAL {
+    ?entity rdfs:label ?entityLabel.
+    FILTER(LANG(?entityLabel) IN ("fr", "en", "mul"))
+  }
+}
+ORDER BY ?entity LANG(?entityLabel)
+LIMIT 100

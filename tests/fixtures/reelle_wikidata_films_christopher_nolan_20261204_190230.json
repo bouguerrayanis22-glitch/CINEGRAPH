@@ -1,0 +1,313 @@
+{
+  "head" : {
+    "vars" : [ "film", "filmLabelFr", "filmLabelEn", "filmLabelMul", "releaseDate" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131547207"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "L'Odyssée"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Odyssey"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2026-07-06T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108839994"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Oppenheimer"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2023-07-11T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63985561"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Tenet"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-08-13T00:00:00Z"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Tenet"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21935651"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Dunkerque"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Dunkirk"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2017-07-13T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21869743"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Quay"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2015-01-01T00:00:00Z"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Quay"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13417189"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Interstellar"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Interstellar"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-10-26T00:00:00Z"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Interstellar"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189330"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Dark Knight Rises"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2012-07-20T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25188"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Inception"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Inception"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2010-07-08T00:00:00Z"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Inception"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q163872"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "The Dark Knight : Le Chevalier noir"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Dark Knight"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2008-07-18T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q46551"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Le Prestige"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "The Prestige"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2006-10-17T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q166262"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Batman Begins"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2005-06-15T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q429969"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Insomnia"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2002-01-01T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q190525"
+      },
+      "filmLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Memento"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2000-09-05T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q685817"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Following, le suiveur"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "1998-04-24T00:00:00Z"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Following"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3036885"
+      },
+      "filmLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Doodlebug"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "1997-01-01T00:00:00Z"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Doodlebug"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124758311"
+      },
+      "releaseDate" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "1990-09-12T00:00:00Z"
+      }
+    }, {
+      "film" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124819520"
+      },
+      "filmLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Larceny"
+      }
+    } ]
+  }
+}

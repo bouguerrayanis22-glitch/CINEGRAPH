@@ -1,0 +1,28 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT
+  ?person ?personLabelFr ?personLabelEn ?personLabelMul
+  ?instanceOf ?instanceOfLabelFr ?instanceOfLabelEn ?instanceOfLabelMul
+  ?occupation ?occupationLabelFr ?occupationLabelEn ?occupationLabelMul
+WHERE {
+  VALUES ?person { __PERSON_QID_VALUES__ }
+
+  OPTIONAL {
+    ?person wdt:P31 ?instanceOf.
+    OPTIONAL { ?instanceOf rdfs:label ?instanceOfLabelFr. FILTER(LANG(?instanceOfLabelFr) = "fr") }
+    OPTIONAL { ?instanceOf rdfs:label ?instanceOfLabelEn. FILTER(LANG(?instanceOfLabelEn) = "en") }
+    OPTIONAL { ?instanceOf rdfs:label ?instanceOfLabelMul. FILTER(LANG(?instanceOfLabelMul) = "mul") }
+  }
+  OPTIONAL {
+    ?person wdt:P106 ?occupation.
+    OPTIONAL { ?occupation rdfs:label ?occupationLabelFr. FILTER(LANG(?occupationLabelFr) = "fr") }
+    OPTIONAL { ?occupation rdfs:label ?occupationLabelEn. FILTER(LANG(?occupationLabelEn) = "en") }
+    OPTIONAL { ?occupation rdfs:label ?occupationLabelMul. FILTER(LANG(?occupationLabelMul) = "mul") }
+  }
+  OPTIONAL { ?person rdfs:label ?personLabelFr. FILTER(LANG(?personLabelFr) = "fr") }
+  OPTIONAL { ?person rdfs:label ?personLabelEn. FILTER(LANG(?personLabelEn) = "en") }
+  OPTIONAL { ?person rdfs:label ?personLabelMul. FILTER(LANG(?personLabelMul) = "mul") }
+}
+ORDER BY ?person ?instanceOf ?occupation
+LIMIT 100

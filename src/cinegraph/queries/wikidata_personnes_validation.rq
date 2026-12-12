@@ -1,0 +1,31 @@
+# Valide un être humain ayant au moins un film dans le rôle demandé.
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <http://schema.org/>
+SELECT DISTINCT
+  ?person ?personLabelFr ?personLabelEn ?personLabelMul
+  ?birthYear ?descriptionFr ?descriptionEn ?descriptionMul
+WHERE {
+  VALUES ?person { __PERSON_QID_VALUES__ }
+  VALUES ?roleProperty { __ROLE_PROPERTY__ }
+
+  ?person wdt:P31 wd:Q5.
+  FILTER EXISTS {
+    ?film ?roleProperty ?person.
+    ?film wdt:P31/wdt:P279* wd:Q11424.
+  }
+
+  OPTIONAL {
+    ?person wdt:P569 ?birthDate.
+    BIND(YEAR(?birthDate) AS ?birthYear)
+  }
+  OPTIONAL { ?person rdfs:label ?personLabelFr. FILTER(LANG(?personLabelFr) = "fr") }
+  OPTIONAL { ?person rdfs:label ?personLabelEn. FILTER(LANG(?personLabelEn) = "en") }
+  OPTIONAL { ?person rdfs:label ?personLabelMul. FILTER(LANG(?personLabelMul) = "mul") }
+  OPTIONAL { ?person schema:description ?descriptionFr. FILTER(LANG(?descriptionFr) = "fr") }
+  OPTIONAL { ?person schema:description ?descriptionEn. FILTER(LANG(?descriptionEn) = "en") }
+  OPTIONAL { ?person schema:description ?descriptionMul. FILTER(LANG(?descriptionMul) = "mul") }
+}
+ORDER BY ?person
+LIMIT 50

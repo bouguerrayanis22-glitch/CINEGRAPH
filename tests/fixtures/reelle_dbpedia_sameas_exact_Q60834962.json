@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["resource", "wikidataUri"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "resource": { "type": "uri", "value": "http://dbpedia.org/resource/Dune_(2021_film)" }	, "wikidataUri": { "type": "uri", "value": "http://www.wikidata.org/entity/Q60834962" }} ] } }

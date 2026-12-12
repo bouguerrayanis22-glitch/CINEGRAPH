@@ -1,0 +1,10 @@
+# Récupère uniquement les descriptions fr/en de la personne liée.
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?resource ?description ?language WHERE {
+  VALUES ?resource { __DBPEDIA_RESOURCE__ }
+  ?resource dbo:abstract ?description.
+  FILTER(LANG(?description) IN ("fr", "en"))
+  BIND(LANG(?description) AS ?language)
+}
+ORDER BY ?language ?description
+LIMIT 20

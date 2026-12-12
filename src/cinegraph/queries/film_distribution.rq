@@ -1,0 +1,28 @@
+# Renvoie au plus 20 acteurs, leur nombre total et un ordre P1545 s'il existe.
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?actor ?actorLabelFr ?actorLabelEn ?actorLabelMul ?order ?totalActors WHERE {
+  VALUES ?film { __FILM_QID__ }
+  {
+    SELECT (COUNT(DISTINCT ?actorItem) AS ?totalActors) WHERE {
+      VALUES ?film { __FILM_QID__ }
+      ?film wdt:P161 ?actorItem.
+    }
+  }
+  {
+    SELECT ?actor (MIN(?ordinal) AS ?order) WHERE {
+      VALUES ?film { __FILM_QID__ }
+      ?film p:P161 ?statement.
+      ?statement ps:P161 ?actor.
+      OPTIONAL { ?statement pq:P1545 ?ordinal. }
+    }
+    GROUP BY ?actor
+  }
+  OPTIONAL { ?actor rdfs:label ?actorLabelFr. FILTER(LANG(?actorLabelFr) = "fr") }
+  OPTIONAL { ?actor rdfs:label ?actorLabelEn. FILTER(LANG(?actorLabelEn) = "en") }
+  OPTIONAL { ?actor rdfs:label ?actorLabelMul. FILTER(LANG(?actorLabelMul) = "mul") }
+}
+ORDER BY
+  IF(BOUND(?order), 0, 1)
+  IF(BOUND(?order) && REGEX(STR(?order), "^[0-9]+$"), xsd:integer(?order), 2147483647)
+  STR(?actor)
+LIMIT 20

@@ -1,0 +1,18 @@
+# Renvoie les QID et libellés des réalisateurs et producteurs du film.
+SELECT DISTINCT ?relation ?person ?personLabelFr ?personLabelEn ?personLabelMul WHERE {
+  VALUES ?film { __FILM_QID__ }
+  {
+    ?film wdt:P57 ?person.
+    BIND("réalisateur" AS ?relation)
+  }
+  UNION
+  {
+    ?film wdt:P162 ?person.
+    BIND("producteur" AS ?relation)
+  }
+  OPTIONAL { ?person rdfs:label ?personLabelFr. FILTER(LANG(?personLabelFr) = "fr") }
+  OPTIONAL { ?person rdfs:label ?personLabelEn. FILTER(LANG(?personLabelEn) = "en") }
+  OPTIONAL { ?person rdfs:label ?personLabelMul. FILTER(LANG(?personLabelMul) = "mul") }
+}
+ORDER BY ?relation ?person
+LIMIT 100

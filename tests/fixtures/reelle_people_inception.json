@@ -1,0 +1,60 @@
+{
+  "head" : {
+    "vars" : [ "relation", "person", "personLabelFr", "personLabelEn", "personLabelMul" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "relation" : {
+        "type" : "literal",
+        "value" : "producteur"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q242951"
+      },
+      "personLabelFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Emma Thomas"
+      },
+      "personLabelEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Emma Thomas"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Emma Thomas"
+      }
+    }, {
+      "relation" : {
+        "type" : "literal",
+        "value" : "producteur"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      }
+    }, {
+      "relation" : {
+        "type" : "literal",
+        "value" : "réalisateur"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25191"
+      },
+      "personLabelMul" : {
+        "xml:lang" : "mul",
+        "type" : "literal",
+        "value" : "Christopher Nolan"
+      }
+    } ]
+  }
+}

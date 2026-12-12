@@ -1,0 +1,29 @@
+# Valide les films, choisit la date minimale et renvoie les réalisateurs distincts.
+SELECT DISTINCT
+  ?film ?filmLabelFr ?filmLabelEn ?filmLabelMul ?releaseDate
+  ?director ?directorLabelFr ?directorLabelEn ?directorLabelMul
+WHERE {
+  VALUES ?film { __FILM_QIDS__ }
+  ?film wdt:P31/wdt:P279* wd:Q11424.
+
+  OPTIONAL { ?film rdfs:label ?filmLabelFr. FILTER(LANG(?filmLabelFr) = "fr") }
+  OPTIONAL { ?film rdfs:label ?filmLabelEn. FILTER(LANG(?filmLabelEn) = "en") }
+  OPTIONAL { ?film rdfs:label ?filmLabelMul. FILTER(LANG(?filmLabelMul) = "mul") }
+
+  OPTIONAL {
+    SELECT ?film (MIN(?date) AS ?releaseDate) WHERE {
+      VALUES ?film { __FILM_QIDS__ }
+      ?film wdt:P577 ?date.
+    }
+    GROUP BY ?film
+  }
+
+  OPTIONAL {
+    ?film wdt:P57 ?director.
+    OPTIONAL { ?director rdfs:label ?directorLabelFr. FILTER(LANG(?directorLabelFr) = "fr") }
+    OPTIONAL { ?director rdfs:label ?directorLabelEn. FILTER(LANG(?directorLabelEn) = "en") }
+    OPTIONAL { ?director rdfs:label ?directorLabelMul. FILTER(LANG(?directorLabelMul) = "mul") }
+  }
+}
+ORDER BY ?film ?director
+LIMIT 500
