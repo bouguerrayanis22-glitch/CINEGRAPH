@@ -63,6 +63,4 @@ Le sélecteur propose Film, Acteur, Réalisateur et Producteur. La recherche par
 - [Guide de lecture du code](docs/guide-de-lecture.md)
 
 
-## Déclaration
 
-[À COMPLÉTER PAR L'ÉQUIPE : mention éventuelle de l'usage d'outils d'assistance selon les règles du module]
