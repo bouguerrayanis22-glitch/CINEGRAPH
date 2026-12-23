@@ -60,7 +60,6 @@ Le sélecteur propose Film, Acteur, Réalisateur et Producteur. La recherche par
 - [Cahier des charges](docs/cahier-des-charges.md)
 - [Architecture](docs/architecture.md)
 - [Rapport des fichiers](docs/rapport-fichiers.md)
-- [Recette](docs/recette.md)
 - [Guide de lecture du code](docs/guide-de-lecture.md)
 
 
