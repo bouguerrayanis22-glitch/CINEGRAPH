@@ -61,7 +61,6 @@ Le sélecteur propose Film, Acteur, Réalisateur et Producteur. La recherche par
 - [Architecture](docs/architecture.md)
 - [Rapport des fichiers](docs/rapport-fichiers.md)
 - [Recette](docs/recette.md)
-- [Soutenance](docs/soutenance.md)
 - [Guide de lecture du code](docs/guide-de-lecture.md)
 
 
