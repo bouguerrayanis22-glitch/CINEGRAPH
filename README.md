@@ -64,7 +64,7 @@ Le sélecteur propose Film, Acteur, Réalisateur et Producteur. La recherche par
 - [Recette](docs/recette.md)
 - [Soutenance](docs/soutenance.md)
 - [Guide de lecture du code](docs/guide-de-lecture.md)
-- [Checklist du jour de la soutenance](docs/checklist-jour-j.md)
+
 
 ## Déclaration
 
